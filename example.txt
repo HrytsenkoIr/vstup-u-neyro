@@ -1,0 +1,63 @@
+text,label
+I absolutely love this movie,positive
+It was a wonderful day,positive
+I feel so happy today,positive
+Everything works perfectly,positive
+I really enjoyed this game,positive
+This is the best purchase ever,positive
+I am in a great mood,positive
+This lesson is very interesting,positive
+Everything turned out amazing,positive
+I am satisfied with the result,positive
+It is nice to hear that,positive
+This music is beautiful,positive
+I love using this app,positive
+The weather is gorgeous today,positive
+This phone works brilliantly,positive
+I am having so much fun,positive
+I received great news,positive
+Everything is awesome,positive
+That was an enjoyable experience,positive
+I am glad to help,positive
+
+I do not like this at all,negative
+It was an awful day,negative
+I am extremely upset,negative
+Everything works poorly,negative
+I did not enjoy this game,negative
+This is the worst purchase ever,negative
+I am in a bad mood,negative
+This lesson is very boring,negative
+Everything turned out terrible,negative
+I am unsatisfied with the result,negative
+It is unpleasant to hear that,negative
+This music is terrible,negative
+I absolutely hate this app,negative
+The weather is horrible today,positive
+This phone works terribly,negative
+I feel sad,negative
+I received bad news,negative
+Everything is so bad,negative
+That was an unpleasant experience,negative
+I am deeply disappointed,negative
+
+Today is Monday,neutral
+I am going to the shop,neutral
+I have a mobile phone,neutral
+It is evening right now,neutral
+I am reading a book,neutral
+It is just a regular day,neutral
+Today is a math lesson,neutral
+I am sitting at home,neutral
+There is a book on the table,neutral
+I am looking out the window,neutral
+The temperature is twenty degrees,neutral
+He went to work,neutral
+This is just information,neutral
+I opened the application,neutral
+There are classes today,neutral
+It is quiet in the room,neutral
+The computer is turned on,neutral
+I have a pen,neutral
+There are many goods in the store,neutral
+I am waiting for the bus,neutral
